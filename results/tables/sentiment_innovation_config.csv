@@ -1,0 +1,2 @@
+discovery_period,holdout_period,selection_objective,selection_cost_bps,sentiment_model,window,coverage_k,strength,direction,max_weight
+2021-2022,2023,Discovery net Sharpe ratio,25,Plain VADER,63,5.0,-0.5,contrarian,0.2
